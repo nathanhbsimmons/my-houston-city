@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="card_image_height">180dp</dimen>
+    <dimen name="category_card_height">120dp</dimen>
+    <dimen name="detail_image_height">240dp</dimen>
+    <dimen name="nav_rail_width">80dp</dimen>
+</resources>

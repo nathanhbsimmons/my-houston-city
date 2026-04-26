@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Houston City</string>
+
+    <!-- Category Names -->
+    <string name="category_coffee">Coffee Shops</string>
+    <string name="category_restaurants">Restaurants</string>
+    <string name="category_kid_friendly">Kid-Friendly</string>
+    <string name="category_parks">Parks</string>
+    <string name="category_shopping">Shopping</string>
+
+    <!-- Navigation labels -->
+    <string name="back_button">Back</string>
+
+    <!-- Coffee Shops -->
+    <string name="place_blacksmith_name">Blacksmith</string>
+    <string name="place_blacksmith_description">Houston\'s premier specialty coffee bar, known for meticulous sourcing and expert baristas. A must-visit for serious coffee lovers in the Montrose neighborhood.</string>
+    <string name="place_blacksmith_address">1018 Westheimer Rd, Houston, TX 77006</string>
+
+    <string name="place_antidote_name">Antidote Coffee</string>
+    <string name="place_antidote_description">A cozy Heights neighborhood staple with rotating single-origin coffees, homemade pastries, and a welcoming bohemian atmosphere perfect for working or relaxing.</string>
+    <string name="place_antidote_address">729 Studewood St, Houston, TX 77007</string>
+
+    <string name="place_agora_name">Agora</string>
+    <string name="place_agora_description">An eclectic Montrose coffee house and wine bar open late into the night. Mismatched furniture, exposed brick, and an artsy crowd make it uniquely Houston.</string>
+    <string name="place_agora_address">1712 Westheimer Rd, Houston, TX 77098</string>
+
+    <!-- Restaurants -->
+    <string name="place_pappadeaux_name">Pappadeaux Seafood Kitchen</string>
+    <string name="place_pappadeaux_description">A Houston institution serving Cajun-inspired Gulf Coast seafood since 1976. Famous for its crawfish étouffée, shrimp and grits, and indulgent desserts.</string>
+    <string name="place_pappadeaux_address">2410 Richmond Ave, Houston, TX 77098</string>
+
+    <string name="place_ninfas_name">The Original Ninfa\'s on Navigation</string>
+    <string name="place_ninfas_description">The birthplace of the fajita as we know it today. Mama Ninfa\'s legendary Tex-Mex has been drawing Houstonians to Navigation Boulevard since 1973.</string>
+    <string name="place_ninfas_address">2704 Navigation Blvd, Houston, TX 77003</string>
+
+    <string name="place_killens_name">Killen\'s Barbecue</string>
+    <string name="place_killens_description">Award-winning pitmaster Ronnie Killen slow-smokes some of the finest beef brisket in Texas. Worth every minute of the famous line outside this Pearland gem.</string>
+    <string name="place_killens_address">3613 E Broadway St, Pearland, TX 77581</string>
+
+    <!-- Kid-Friendly -->
+    <string name="place_space_center_name">Space Center Houston</string>
+    <string name="place_space_center_description">The official visitor center of NASA\'s Johnson Space Center. Touch a moon rock, see real spacecraft, and be inspired by humanity\'s greatest adventures in space exploration.</string>
+    <string name="place_space_center_address">1601 NASA Pkwy, Houston, TX 77058</string>
+
+    <string name="place_childrens_museum_name">Children\'s Museum Houston</string>
+    <string name="place_childrens_museum_description">A dynamic hands-on museum designed for kids ages birth to 12. Interactive exhibits spanning science, culture, health, and the arts spark curiosity and learning through play.</string>
+    <string name="place_childrens_museum_address">1500 Binz St, Houston, TX 77004</string>
+
+    <string name="place_houston_zoo_name">Houston Zoo</string>
+    <string name="place_houston_zoo_description">Home to over 6,000 animals representing 900 species across 55 lush acres in Hermann Park. One of the top-attended zoos in the nation and beloved by Houston families.</string>
+    <string name="place_houston_zoo_address">6200 Hermann Park Dr, Houston, TX 77030</string>
+
+    <!-- Parks -->
+    <string name="place_hermann_park_name">Hermann Park</string>
+    <string name="place_hermann_park_description">Houston\'s beloved 445-acre green oasis in the Museum District. Features a scenic lake, Japanese garden, outdoor theater, pedal boats, and the famous Sam Houston statue.</string>
+    <string name="place_hermann_park_address">6001 Fannin St, Houston, TX 77030</string>
+
+    <string name="place_buffalo_bayou_name">Buffalo Bayou Park</string>
+    <string name="place_buffalo_bayou_description">A stunning 160-acre urban park stretching along the bayou near downtown. Beautiful trails, public art, the bat colony under Waugh Bridge, and spectacular skyline views.</string>
+    <string name="place_buffalo_bayou_address">105 Sabine St, Houston, TX 77007</string>
+
+    <string name="place_memorial_park_name">Memorial Park</string>
+    <string name="place_memorial_park_description">One of the largest urban parks in the U.S. at nearly 1,500 acres. A favorite of runners, cyclists, and nature lovers with miles of trails through a lush urban forest.</string>
+    <string name="place_memorial_park_address">6501 Memorial Dr, Houston, TX 77007</string>
+
+    <!-- Shopping -->
+    <string name="place_galleria_name">The Galleria</string>
+    <string name="place_galleria_description">Texas\'s largest mall with over 400 stores including luxury brands like Gucci and Tiffany &amp; Co., two ice rinks, and a vast food court. A Houston landmark since 1970.</string>
+    <string name="place_galleria_address">5085 Westheimer Rd, Houston, TX 77056</string>
+
+    <string name="place_rice_village_name">Rice Village</string>
+    <string name="place_rice_village_description">A charming 16-block outdoor shopping district near Rice University with an eclectic mix of local boutiques, national brands, restaurants, and coffee shops.</string>
+    <string name="place_rice_village_address">2512 Amherst St, Houston, TX 77005</string>
+
+    <string name="place_highland_village_name">Highland Village</string>
+    <string name="place_highland_village_description">An upscale open-air shopping center featuring Williams-Sonoma, Pottery Barn, lululemon, and a curated selection of boutiques and dining in a beautifully landscaped setting.</string>
+    <string name="place_highland_village_address">4055 Westheimer Rd, Houston, TX 77027</string>
+</resources>
