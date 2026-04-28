@@ -33,6 +33,16 @@ class HoustonViewModel : ViewModel() {
         }
     }
 
+    fun clearSelection() {
+        _uiState.update { currentState ->
+            currentState.copy(
+                selectedCategory = null,
+                selectedPlace = null,
+                isShowingPlaceDetail = false
+            )
+        }
+    }
+
     fun navigateBackToList() {
         _uiState.update { currentState ->
             currentState.copy(
