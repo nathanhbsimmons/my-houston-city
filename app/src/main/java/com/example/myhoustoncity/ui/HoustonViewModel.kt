@@ -33,7 +33,7 @@ class HoustonViewModel : ViewModel() {
         }
     }
 
-    fun resetToHome() {
+    fun clearSelection() {
         _uiState.update { currentState ->
             currentState.copy(
                 selectedCategory = null,
